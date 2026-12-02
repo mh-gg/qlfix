@@ -20,7 +20,7 @@ You need the Linux x64 dedicated server (`qzeroded.x64`, build 1069), `gcc`
 and `make`.
 
 ```
-git clone <this repository> qlfix
+git clone https://github.com/mh-gg/qlfix.git
 cd qlfix
 make && make check
 ```
